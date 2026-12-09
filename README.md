@@ -51,7 +51,7 @@ throughout are defined in the [glossary](GLOSSARY.md).
 
 A 30-second walkthrough: trace an answer, judge it, and let the recovery agent heal the failure.
 
-https://github.com/user-attachments/assets/9e94fdb2-fc38-4ef6-9288-69bd23c2ef73
+https://github.com/user-attachments/assets/86640ba4-c076-4cf7-b40c-7c9252d42a9b
 
 ## What it does
 
